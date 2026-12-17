@@ -90,9 +90,3 @@ erDiagram
         int modifier
         varchar outcome
     }
-```
-
-## Запуск
-1. Установить библиотеку: `pip install psycopg2-binary`
-2. Создать БД `dnd_game` в PostgreSQL и выполнить `init_db.sql`.
-3. В файле `game.py` указать свой пароль от PostgreSQL и запустить: `python game.py`
